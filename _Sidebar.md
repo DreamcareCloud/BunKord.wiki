@@ -1,4 +1,4 @@
 ## Features
 
-- [Reaction Roles](Features\ReactionRoles)
-- [Greeting](Features\Greeting)
+- [Reaction Roles](Feature\ReactionRoles)
+- [Greeting](Feature\Greeting)

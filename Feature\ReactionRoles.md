@@ -1,7 +1,20 @@
 # Reaction Roles
 
-## Commands
+# Commands
 
-### /setup roles menu <menu|NEW> <title> [description]
+## Menu
+### Add
+`/setup roles menu <NEW> <title> [description]`
 
-### /setup roles option <menu> <emoji> <role> [description]
+### Update
+`/setup roles menu <menu> <title> [description]`
+
+### Remove
+Remove the entire message from Discord
+
+## Reaction / Option
+### Add / Update
+`/setup roles reaction <emoji> <@role> [description]`
+
+### Remove
+Remove the specific reaction emoji entirely from the message

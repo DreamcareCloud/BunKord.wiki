@@ -14,7 +14,7 @@ Remove the entire message from Discord
 
 ## Reaction / Option
 ### Add / Update
-`/setup roles reaction <emoji> <@role> [description]`
+`/setup roles option <emoji> <@role> [description]`
 
 ### Remove
 Remove the specific reaction emoji entirely from the message
